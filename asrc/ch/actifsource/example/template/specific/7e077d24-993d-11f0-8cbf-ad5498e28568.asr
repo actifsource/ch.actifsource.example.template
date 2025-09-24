@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource format="5.6.0" guid="7e077d24-993d-11f0-8cbf-ad5498e28568">
+  <owns predicate="3ed61e49-993d-11f0-8cbf-ad5498e28568">
+    <resource statement-guid="c657251b-993d-11f0-8cbf-ad5498e28568" type="resource" guid="c656d6f8-993d-11f0-8cbf-ad5498e28568" />
+    <resource statement-guid="b2759e31-993e-11f0-8cbf-ad5498e28568" type="resource" guid="b275771e-993e-11f0-8cbf-ad5498e28568" />
+    <resource statement-guid="b2f97435-993e-11f0-8cbf-ad5498e28568" type="resource" guid="b2f8d7f2-993e-11f0-8cbf-ad5498e28568" />
+  </owns>
+  <owns predicate="2db16da1-993e-11f0-8cbf-ad5498e28568">
+    <resource statement-guid="b7de0c49-993e-11f0-8cbf-ad5498e28568" type="resource" guid="b7dde536-993e-11f0-8cbf-ad5498e28568" />
+    <resource statement-guid="bb3e002e-993e-11f0-8cbf-ad5498e28568" type="resource" guid="bb3d8afb-993e-11f0-8cbf-ad5498e28568" />
+    <resource statement-guid="bb700cb2-993e-11f0-8cbf-ad5498e28568" type="resource" guid="bb6fe59f-993e-11f0-8cbf-ad5498e28568" />
+  </owns>
+  <predicate guid="3169f49a-f91f-11d9-bb45-5fabdff7c7da">
+    <object statement-guid="7e07a436-993d-11f0-8cbf-ad5498e28568" type="resource" guid="3ed61e48-993d-11f0-8cbf-ad5498e28568" />
+  </predicate>
+  <predicate guid="33fc8660-f91f-11d9-bb45-5fabdff7c7da">
+    <object statement-guid="7e07f257-993d-11f0-8cbf-ad5498e28568" type="literal">RootA</object>
+  </predicate>
+  <predicate guid="3ed61e49-993d-11f0-8cbf-ad5498e28568">
+    <object statement-guid="c657251b-993d-11f0-8cbf-ad5498e28568">
+      <resource guid="c656d6f8-993d-11f0-8cbf-ad5498e28568">
+        <predicate guid="3169f49a-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="c656fe0a-993d-11f0-8cbf-ad5498e28568" type="resource" guid="3ed5f825-993d-11f0-8cbf-ad5498e28568" />
+        </predicate>
+        <predicate guid="33fc8660-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="ae74af5d-993e-11f0-8cbf-ad5498e28568" type="literal">Source1</object>
+        </predicate>
+      </resource>
+    </object>
+    <object statement-guid="b2759e31-993e-11f0-8cbf-ad5498e28568">
+      <resource guid="b275771e-993e-11f0-8cbf-ad5498e28568">
+        <predicate guid="3169f49a-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="b275771f-993e-11f0-8cbf-ad5498e28568" type="resource" guid="3ed5f825-993d-11f0-8cbf-ad5498e28568" />
+        </predicate>
+        <predicate guid="33fc8660-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="b2757720-993e-11f0-8cbf-ad5498e28568" type="literal">Source2</object>
+        </predicate>
+      </resource>
+    </object>
+    <object statement-guid="b2f97435-993e-11f0-8cbf-ad5498e28568">
+      <resource guid="b2f8d7f2-993e-11f0-8cbf-ad5498e28568">
+        <predicate guid="3169f49a-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="b2f8d7f3-993e-11f0-8cbf-ad5498e28568" type="resource" guid="3ed5f825-993d-11f0-8cbf-ad5498e28568" />
+        </predicate>
+        <predicate guid="33fc8660-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="b2f8d7f4-993e-11f0-8cbf-ad5498e28568" type="literal">Source3</object>
+        </predicate>
+      </resource>
+    </object>
+  </predicate>
+  <predicate guid="2db16da1-993e-11f0-8cbf-ad5498e28568">
+    <object statement-guid="b7de0c49-993e-11f0-8cbf-ad5498e28568">
+      <resource guid="b7dde536-993e-11f0-8cbf-ad5498e28568">
+        <predicate guid="3169f49a-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="b7de0c48-993e-11f0-8cbf-ad5498e28568" type="resource" guid="3ed5f825-993d-11f0-8cbf-ad5498e28568" />
+        </predicate>
+        <predicate guid="33fc8660-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="b85eadfa-993e-11f0-8cbf-ad5498e28568" type="literal">Target1</object>
+        </predicate>
+      </resource>
+    </object>
+    <object statement-guid="bb3e002e-993e-11f0-8cbf-ad5498e28568">
+      <resource guid="bb3d8afb-993e-11f0-8cbf-ad5498e28568">
+        <predicate guid="3169f49a-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="bb3d8afc-993e-11f0-8cbf-ad5498e28568" type="resource" guid="3ed5f825-993d-11f0-8cbf-ad5498e28568" />
+        </predicate>
+        <predicate guid="33fc8660-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="bb3d8afd-993e-11f0-8cbf-ad5498e28568" type="literal">Target2</object>
+        </predicate>
+      </resource>
+    </object>
+    <object statement-guid="bb700cb2-993e-11f0-8cbf-ad5498e28568">
+      <resource guid="bb6fe59f-993e-11f0-8cbf-ad5498e28568">
+        <predicate guid="3169f49a-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="bb6fe5a0-993e-11f0-8cbf-ad5498e28568" type="resource" guid="3ed5f825-993d-11f0-8cbf-ad5498e28568" />
+        </predicate>
+        <predicate guid="33fc8660-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="bb6fe5a1-993e-11f0-8cbf-ad5498e28568" type="literal">Target3</object>
+        </predicate>
+      </resource>
+    </object>
+  </predicate>
+</resource>
+

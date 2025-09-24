@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource format="5.6.0" guid="3ed61e48-993d-11f0-8cbf-ad5498e28568">
+  <owns predicate="339930af-f91f-11d9-bb45-5fabdff7c7da">
+    <resource statement-guid="3ed66cef-993d-11f0-8cbf-ad5498e28568" type="resource" guid="3ed61e49-993d-11f0-8cbf-ad5498e28568" />
+    <resource statement-guid="2db25807-993e-11f0-8cbf-ad5498e28568" type="resource" guid="2db16da1-993e-11f0-8cbf-ad5498e28568" />
+  </owns>
+  <predicate guid="3169f49a-f91f-11d9-bb45-5fabdff7c7da">
+    <object statement-guid="3ed66ce8-993d-11f0-8cbf-ad5498e28568" type="resource" guid="2576b879-f91f-11d9-bb45-5fabdff7c7da" />
+  </predicate>
+  <predicate guid="32d2854d-f91f-11d9-bb45-5fabdff7c7da">
+    <object statement-guid="3ed66ce9-993d-11f0-8cbf-ad5498e28568" type="resource" guid="270595db-f91f-11d9-bb45-5fabdff7c7da" />
+  </predicate>
+  <predicate guid="339930af-f91f-11d9-bb45-5fabdff7c7da">
+    <object statement-guid="3ed66cef-993d-11f0-8cbf-ad5498e28568">
+      <resource guid="3ed61e49-993d-11f0-8cbf-ad5498e28568">
+        <predicate guid="3169f49a-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="3ed66cea-993d-11f0-8cbf-ad5498e28568" type="resource" guid="bdde7d1f-c9d5-11e5-9831-156e07955359" />
+        </predicate>
+        <predicate guid="33fc8660-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="3ed66ceb-993d-11f0-8cbf-ad5498e28568" type="literal">source</object>
+        </predicate>
+        <predicate guid="ec497726-82e5-11da-bec9-79935dcc853f">
+          <object statement-guid="3ed66cec-993d-11f0-8cbf-ad5498e28568" type="resource" guid="ec497723-82e5-11da-bec9-79935dcc853f" />
+        </predicate>
+        <predicate guid="ec497727-82e5-11da-bec9-79935dcc853f">
+          <object statement-guid="3ed66ced-993d-11f0-8cbf-ad5498e28568" type="resource" guid="ec497722-82e5-11da-bec9-79935dcc853f" />
+        </predicate>
+        <predicate guid="5ba8fb1b-c0c7-11df-bc15-5b8c4150127a">
+          <object statement-guid="3ed66cee-993d-11f0-8cbf-ad5498e28568" type="resource" guid="3ed5f825-993d-11f0-8cbf-ad5498e28568" />
+        </predicate>
+      </resource>
+    </object>
+    <object statement-guid="2db25807-993e-11f0-8cbf-ad5498e28568">
+      <resource guid="2db16da1-993e-11f0-8cbf-ad5498e28568">
+        <predicate guid="3169f49a-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="2db16da2-993e-11f0-8cbf-ad5498e28568" type="resource" guid="bdde7d1f-c9d5-11e5-9831-156e07955359" />
+        </predicate>
+        <predicate guid="33fc8660-f91f-11d9-bb45-5fabdff7c7da">
+          <object statement-guid="2db16da3-993e-11f0-8cbf-ad5498e28568" type="literal">target</object>
+        </predicate>
+        <predicate guid="ec497726-82e5-11da-bec9-79935dcc853f">
+          <object statement-guid="2db16da4-993e-11f0-8cbf-ad5498e28568" type="resource" guid="ec497723-82e5-11da-bec9-79935dcc853f" />
+        </predicate>
+        <predicate guid="ec497727-82e5-11da-bec9-79935dcc853f">
+          <object statement-guid="2db16da5-993e-11f0-8cbf-ad5498e28568" type="resource" guid="ec497722-82e5-11da-bec9-79935dcc853f" />
+        </predicate>
+        <predicate guid="5ba8fb1b-c0c7-11df-bc15-5b8c4150127a">
+          <object statement-guid="2db16da6-993e-11f0-8cbf-ad5498e28568" type="resource" guid="3ed5f825-993d-11f0-8cbf-ad5498e28568" />
+        </predicate>
+      </resource>
+    </object>
+  </predicate>
+  <predicate guid="33fc8660-f91f-11d9-bb45-5fabdff7c7da">
+    <object statement-guid="3ed66d10-993d-11f0-8cbf-ad5498e28568" type="literal">Root</object>
+  </predicate>
+</resource>
+

@@ -21,7 +21,7 @@ public class TestFunctions {
   public static interface IAFunctions extends IDynamicResourceExtension {
 
     @IDynamicResourceExtension.MethodId("7e89616d-993e-11f0-8cbf-ad5498e28568")
-    public java.lang.String sourceTargetEntry(final ch.actifsource.core.javamodel.INamedResource target);
+    public java.lang.String sourceTargetEntry(final ch.actifsource.example.template.generic.javamodel.IA target);
 
   }
   
@@ -45,4 +45,4 @@ public class TestFunctions {
 
 }
 
-/* Actifsource ID=[5349246f-db37-11de-82b8-17be2e034a3b,3ed61e50-993d-11f0-8cbf-ad5498e28568,Dzq6OtkNSSWxWFX4Vr0ZgtDXvTM=] */
+/* Actifsource ID=[5349246f-db37-11de-82b8-17be2e034a3b,3ed61e50-993d-11f0-8cbf-ad5498e28568,nFcg2YTUVvnjD149mjUweMGxnh8=] */
